@@ -1,0 +1,65 @@
+{
+  "lead_context": {
+    "project_name": "Enterprise CRM Migration",
+    "industry": "Technology",
+    "initial_interest": "Cloud-based CRM solution with custom integrations",
+    "estimated_value_usd": 75000
+  },
+  "customer": {
+    "email": "sarah.johnson@techcorp.com",
+    "messages": [
+      {
+        "body": "Hi, we're looking to migrate our legacy CRM system to a modern cloud-based solution. We have about 200 users and need custom integrations with our existing tools. Can you help us with this?",
+        "timestamp": "2026-01-15T09:30:00Z"
+      },
+      {
+        "body": "Thanks for the quick response! Yes, we need integrations with Salesforce, HubSpot, and our internal billing system. We're looking to complete this migration by Q2. What's the timeline looking like?",
+        "timestamp": "2026-01-16T14:20:00Z"
+      },
+      {
+        "body": "That timeline works for us. Can you send over a detailed proposal with pricing breakdown? Our leadership team needs to review this by end of month.",
+        "timestamp": "2026-01-18T10:45:00Z"
+      },
+      {
+        "body": "We received the proposal and it looks great! We have a few questions about the data migration process. Can we schedule a call with your technical team next week?",
+        "timestamp": "2026-01-22T16:00:00Z"
+      },
+      {
+        "body": "Perfect! Looking forward to the call on Thursday. Please include your data security specialist as we need to discuss compliance requirements.",
+        "timestamp": "2026-01-24T11:30:00Z"
+      }
+    ]
+  },
+  "collaborators": [
+    {
+      "email": "michael.chen@ourcompany.com",
+      "messages": [
+        {
+          "body": "Hi Sarah, thanks for reaching out! We specialize in CRM migrations and have worked with companies of your size. I'd love to learn more about your specific requirements. Are you available for a discovery call this week?",
+          "timestamp": "2026-01-15T11:00:00Z"
+        },
+        {
+          "body": "Great! For 200 users with those integrations, we typically recommend a 6-8 week implementation timeline. I'll have our solutions architect prepare a customized proposal for you by tomorrow.",
+          "timestamp": "2026-01-16T15:45:00Z"
+        },
+        {
+          "body": "I've sent over the detailed proposal to your email. It includes three pricing tiers based on the level of customization you need. Let me know if you have any questions!",
+          "timestamp": "2026-01-17T09:15:00Z"
+        }
+      ]
+    },
+    {
+      "email": "jennifer.wong@ourcompany.com",
+      "messages": [
+        {
+          "body": "Hi Sarah, I'm Jennifer from our technical team. I'll be joining the call on Thursday to discuss the data migration process and answer any technical questions you have. Looking forward to it!",
+          "timestamp": "2026-01-23T13:20:00Z"
+        },
+        {
+          "body": "Just confirming our call for Thursday at 2 PM EST. I'll bring our security compliance documentation and we can walk through the entire migration process step by step.",
+          "timestamp": "2026-01-24T14:00:00Z"
+        }
+      ]
+    }
+  ]
+}

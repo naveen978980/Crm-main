@@ -1,0 +1,7 @@
+# Backend sensitive files
+backend/token.json
+backend/credentials.json
+backend/__pycache__/
+
+# Node modules
+node_modules/
